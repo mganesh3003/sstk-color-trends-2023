@@ -1,0 +1,1 @@
+# sstk-color-trends-2023
